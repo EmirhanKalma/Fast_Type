@@ -1,0 +1,39 @@
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+}
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.first, .second, .third {
+  display: flex;
+  gap: 10px;
+}
+.first div, .second div, .third div, .space-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  transition: 0.1s;
+  box-shadow: 4px 4px 0px #888888;
+}
+.space-bar {
+  width: 300px;
+  margin-top: 10px;
+}
+.numbers-container{
+    display: flex;
+  gap: 10px;
+}
